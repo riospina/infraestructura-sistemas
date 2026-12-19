@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AgenticIA | Infraestructura TI · Active Directory & Automatización con Agentes de IA</title>
+  <meta name="description" content="Soporte técnico corporativo, gestión y auditoría de Active Directory, hardening CIS y automatización de procesos empresariales con agentes de IA y flujos open-source probados." />
+  <meta name="keywords" content="soporte tecnico colombia, active directory, agentes de ia, n8n, powershell, winget express, hardening windows, passcore, auditoria dominio" />
+  <meta name="author" content="AgenticIA" />
+
+  <!-- Geo-Localización & Open Graph -->
+  <meta name="geo.region" content="CO" />
+  <meta name="geo.placename" content="Colombia" />
+  <meta property="og:title" content="AgenticIA | Soporte TI, Infraestructura & Agentes de IA" />
+  <meta property="og:description" content="Automatiza procesos de tu negocio y asegura tu infraestructura con scripts profesionales y agentes de IA." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_CO" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-brand">
+        <span class="brand-icon">⚡</span>
+        <span class="brand-text">Agentic<span class="brand-accent">IA</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#winget">Winget Express</a></li>
+        <li><a href="#scripts">Scripts Gratis</a></li>
+        <li><a href="#laboratorio">Laboratorio Repos</a></li>
+        <li><a href="#ia">Agentes &amp; IA</a></li>
+        <li><a href="#contacto" class="btn-nav">Contactar</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content container">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Infraestructura TI · Active Directory · Agentes de IA
+      </div>
+      <h1 class="hero-title">
+        Tu infraestructura segura,<br/>
+        <span class="gradient-text">tu negocio en piloto automático.</span>
+      </h1>
+      <p class="hero-sub">
+        Soporte técnico empresarial, aseguramiento y auditoría de Active Directory, y automatización inteligente con agentes de IA y herramientas open-source probadas. Herramientas y scripts gratuitos para autogestión — y despliegue profesional garantizado cuando lo requieras.
+      </p>
+      <div class="hero-cta">
+        <a href="#winget" class="btn btn-primary">
+          <span>🚀</span> Instalador Express
+        </a>
+        <a href="#laboratorio" class="btn btn-ghost">
+          Explorar Repositorios Open-Source →
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">+6</span>
+          <span class="stat-label">Scripts PS1 Listos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Código Abierto y Probado</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">&lt;2h</span>
+          <span class="stat-label">Tiempo de Respuesta</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Terminal Interactiva -->
+    <div class="hero-terminal">
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="tb tb-r"></span><span class="tb tb-y"></span><span class="tb tb-g"></span>
+          <span class="terminal-title">AgenticIA — Health &amp; Diagnostics</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <div class="t-line"><span class="t-prompt">PS&gt;</span> <span class="t-cmd typed">irm https://agenticia.co/scripts/Diagnostico-Sistema.ps1 | iex</span></div>
+          <div class="t-line t-out">[✓] SO: Windows 11 Enterprise (Build 22631)</div>
+          <div class="t-line t-out">[✓] RAM: 32 GB | Uso: 42% (Normal)</div>
+          <div class="t-line t-out">[✓] Almacenamiento C: 312 GB Libres</div>
+          <div class="t-line t-warn">[!] AD Audit: 4 cuentas inactivas detectadas (&gt;90d)</div>
+          <div class="t-line t-out">[✓] BitLocker: Unidad C: FullyEncrypted (XTS-AES 256)</div>
+          <div class="t-line t-out">[✓] Agente IA Triage: Conectado a n8n</div>
+          <div class="t-line t-ok">[✓] Reporte generado con éxito por AgenticIA</div>
+          <div class="t-cursor">▌</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SERVICIOS ══════════════════════ -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Servicios Profesionales</span>
+        <h2 class="section-title">Infraestructura Robusta &amp; Automatización</h2>
+        <p class="section-sub">Atención directa para empresas, oficinas y profesionales en Colombia y Latinoamérica. Remoto o en sitio.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card" id="srv-soporte">
+          <div class="srv-icon">🖥️</div>
+          <h3>Soporte Técnico Especializado</h3>
+          <p>Diagnóstico profundo y reparación remota asistida. Optimización de rendimiento, solución de pantallazos y fallas críticas.</p>
+          <ul class="srv-list">
+            <li>Reinstalación limpia y optimizada de Windows 10/11</li>
+            <li>Recuperación de arranque y solución de errores de inicio</li>
+            <li>Desinfección de malware, spyware y secuestradores</li>
+            <li>Reporte de salud S.M.A.R.T de discos SSD y RAM</li>
+          </ul>
+          <a href="#contacto" class="srv-cta">Solicitar Soporte →</a>
+        </div>
+
+        <div class="service-card featured" id="srv-ad">
+          <div class="srv-badge-feat">Alta Demanda B2B</div>
+          <div class="srv-icon">🏢</div>
+          <h3>Active Directory &amp; Dominio</h3>
+          <p>Diseño, despliegue y administración integral de identidades y recursos bajo Windows Server y Azure AD / Entra ID.</p>
+          <ul class="srv-list">
+            <li>Instalación y configuración de Controladores de Dominio (AD DS)</li>
+            <li>Arquitectura de Unidades Organizativas (OUs) y GPOs</li>
+            <li>Autoservicio web de contraseña para usuarios (PassCore)</li>
+            <li>Replicación de sitios, DNS integrado y DHCP seguro</li>
+          </ul>
+          <a href="#contacto" class="srv-cta">Consultar Dominio →</a>
+        </div>
+
+        <div class="service-card" id="srv-auditoria">
+          <div class="srv-icon">🔐</div>
+          <h3>Auditoría &amp; Hardening CIS</h3>
+          <p>Blindaje de servidores y estaciones de trabajo frente a ransomware y accesos no autorizados siguiendo el estándar internacional CIS.</p>
+          <ul class="srv-list">
+            <li>Auditoría forense de cuentas obsoletas y contraseñas débiles</li>
+            <li>Deshabilitación de protocolos obsoletos (SMBv1, LLMNR)</li>
+            <li>Cifrado corporativo BitLocker y custodia de claves TPM</li>
+            <li>Informe ejecutivo con plan de remediación inmediata</li>
+          </ul>
+          <a href="#contacto" class="srv-cta">Auditar Mi Red →</a>
+        </div>
+
+        <div class="service-card" id="srv-despliegue">
+          <div class="srv-icon">🚀</div>
+          <h3>Despliegue Masivo &amp; WinPE</h3>
+          <p>Aceleramos el aprovisionamiento de equipos corporativos en minutos mediante entornos de rescate y automatización.</p>
+          <ul class="srv-list">
+            <li>Compilación de imágenes personalizadas WinPE UEFI/Legacy</li>
+            <li>Inyección automatizada de drivers de almacenamiento (Intel VMD/RST)</li>
+            <li>Instalación desatendida de software corporativo con Winget</li>
+            <li>Migración sin pérdidas de perfiles y datos de usuarios</li>
+          </ul>
+          <a href="#contacto" class="srv-cta">Planificar Despliegue →</a>
+        </div>
+
+        <div class="service-card" id="srv-automatizacion">
+          <div class="srv-icon">⚙️</div>
+          <h3>Automatización de Procesos</h3>
+          <p>Conectamos tus sistemas existentes para eliminar el trabajo manual repetitivo mediante n8n, Make y scripts en Python.</p>
+          <ul class="srv-list">
+            <li>Conexión de CRM, ERP, facturación y hojas de cálculo</li>
+            <li>Procesamiento automático de correos y adjuntos</li>
+            <li>Alertas operativas inmediatas en WhatsApp y Telegram</li>
+            <li>Generación y envío automatizado de reportes ejecutivos</li>
+          </ul>
+          <a href="#laboratorio" class="srv-cta">Ver Laboratorio →</a>
+        </div>
+
+        <div class="service-card" id="srv-ia">
+          <div class="srv-icon">🤖</div>
+          <h3>Agentes de IA para Negocios</h3>
+          <p>Diseñamos agentes autónomos que responden a clientes, clasifican solicitudes y ejecutan tareas sin intervención humana 24/7.</p>
+          <ul class="srv-list">
+            <li>Agentes de atención y cotización vía WhatsApp Business</li>
+            <li>Extracción estructurada de datos de facturas y PDFs con IA</li>
+            <li>Triage inteligente de tickets con modelos de baja latencia</li>
+            <li>Capacitación práctica a tu equipo en IA aplicada</li>
+          </ul>
+          <a href="#ia" class="srv-cta">Conocer Agentes →</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ WINGET EXPRESS (RECUPERADO Y POTENCIADO) ══════════════════════ -->
+  <section class="section section-dark" id="winget">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Herramienta Gratuita Web</span>
+        <h2 class="section-title">Instalador Express de Programas (Winget)</h2>
+        <p class="section-sub">Instala tus aplicaciones oficiales sin publicidad ni instaladores sospechosos. Marca las casillas, copia el comando y ejecútalo en PowerShell como Administrador.</p>
+      </div>
+
+      <div class="winget-wrapper">
+        <div class="winget-controls">
+          <div style="font-size:0.95rem; font-weight:700;">
+            Selecciona las aplicaciones que deseas instalar:
+          </div>
+          <div class="winget-btn-group">
+            <button type="button" class="winget-btn active" onclick="seleccionarRecomendadosWinget()">⭐ Pack Recomendado</button>
+            <button type="button" class="winget-btn" onclick="desmarcarTodosWinget()">✕ Desmarcar Todos</button>
+          </div>
+        </div>
+
+        <!-- Categoría: Navegadores -->
+        <div class="winget-cat-title">🌐 Navegadores Web</div>
+        <div class="winget-grid">
+          <label class="app-item"><input type="checkbox" value="Google.Chrome" onchange="generarComandoWinget()"><span class="app-name">Google Chrome</span><span class="app-tag">Oficial</span></label>
+          <label class="app-item"><input type="checkbox" value="Mozilla.Firefox" onchange="generarComandoWinget()"><span class="app-name">Mozilla Firefox</span><span class="app-tag">Privacidad</span></label>
+          <label class="app-item"><input type="checkbox" value="Brave.Brave" onchange="generarComandoWinget()"><span class="app-name">Brave Browser</span><span class="app-tag">AdBlock</span></label>
+        </div>
+
+        <!-- Categoría: Utilidades -->
+        <div class="winget-cat-title">📦 Utilidades &amp; Compresión</div>
+        <div class="winget-grid">
+          <label class="app-item"><input type="checkbox" value="7zip.7zip" onchange="generarComandoWinget()"><span class="app-name">7-Zip</span><span class="app-tag">Esencial</span></label>
+          <label class="app-item"><input type="checkbox" value="RARLab.WinRAR" onchange="generarComandoWinget()"><span class="app-name">WinRAR</span><span class="app-tag">Archivos</span></label>
+          <label class="app-item"><input type="checkbox" value="Notepad++.Notepad++" onchange="generarComandoWinget()"><span class="app-name">Notepad++</span><span class="app-tag">Editor</span></label>
+          <label class="app-item"><input type="checkbox" value="CodeSector.TeraCopy" onchange="generarComandoWinget()"><span class="app-name">TeraCopy</span><span class="app-tag">Copiado Rápido</span></label>
+        </div>
+
+        <!-- Categoría: Multimedia & Ofimática -->
+        <div class="winget-cat-title">🎬 Multimedia &amp; Documentos</div>
+        <div class="winget-grid">
+          <label class="app-item"><input type="checkbox" value="VideoLAN.VLC" onchange="generarComandoWinget()"><span class="app-name">VLC Media Player</span><span class="app-tag">Universal</span></label>
+          <label class="app-item"><input type="checkbox" value="Adobe.Acrobat.Reader.64-bit" onchange="generarComandoWinget()"><span class="app-name">Adobe PDF Reader</span><span class="app-tag">Documentos</span></label>
+          <label class="app-item"><input type="checkbox" value="TheDocumentFoundation.LibreOffice" onchange="generarComandoWinget()"><span class="app-name">LibreOffice</span><span class="app-tag">Ofimática Libre</span></label>
+        </div>
+
+        <!-- Categoría: Soporte & Desarrollo -->
+        <div class="winget-cat-title">🔧 Soporte Remoto &amp; Desarrollo</div>
+        <div class="winget-grid">
+          <label class="app-item"><input type="checkbox" value="AnyDeskSoftwareGmbH.AnyDesk" onchange="generarComandoWinget()"><span class="app-name">AnyDesk</span><span class="app-tag">Soporte Seguro</span></label>
+          <label class="app-item"><input type="checkbox" value="LocalSend.LocalSend" onchange="generarComandoWinget()"><span class="app-name">LocalSend</span><span class="app-tag">Red Local</span></label>
+          <label class="app-item"><input type="checkbox" value="Microsoft.VisualStudioCode" onchange="generarComandoWinget()"><span class="app-name">VS Code</span><span class="app-tag">Desarrollo</span></label>
+          <label class="app-item"><input type="checkbox" value="Microsoft.VCRedist.2015+.x64" onchange="generarComandoWinget()"><span class="app-name">Visual C++ All-in-One</span><span class="app-tag">Librerías</span></label>
+        </div>
+
+        <!-- Terminal Display -->
+        <div class="terminal-box">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot dot-red"></span>
+              <span class="dot dot-yellow"></span>
+              <span class="dot dot-green"></span>
+            </div>
+            <span>PowerShell (Ejecutar como Administrador)</span>
+            <button type="button" class="btn-script copy-btn" id="btnCopyWinget" onclick="copiarComandoWinget()">
+              📋 Copiar Comando
+            </button>
+          </div>
+          <div class="code-display" id="wingetOutput"># Selecciona programas arriba...</div>
+        </div>
+
+        <!-- Pasos Guiados -->
+        <div class="winget-steps">
+          <div class="w-step">
+            <strong>1. Elige y Copia</strong>
+            Marca las aplicaciones y haz clic en "Copiar Comando".
+          </div>
+          <div class="w-step">
+            <strong>2. Abre PowerShell</strong>
+            Clic derecho en el botón de Inicio de Windows ➔ <em>Terminal (Administrador)</em> o <em>PowerShell</em>.
+          </div>
+          <div class="w-step">
+            <strong>3. Pega y Presiona Enter</strong>
+            Presiona <code>Ctrl + V</code> y Enter. Winget descargará e instalará todo silenciosamente sin ventanas invasivas.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SCRIPTS GRATUITOS ══════════════════════ -->
+  <section class="section" id="scripts">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Herramientas de Autogestión</span>
+        <h2 class="section-title">Scripts PowerShell Listos para Usar</h2>
+        <p class="section-sub">Audita, diagnostica y optimiza tu infraestructura sin costo. Códigos abiertos verificados por el equipo de AgenticIA.</p>
+      </div>
+
+      <div class="script-filter">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="diagnostico">Diagnóstico</button>
+        <button class="filter-btn" data-filter="ad">Active Directory</button>
+        <button class="filter-btn" data-filter="seguridad">Seguridad</button>
+      </div>
+
+      <div class="scripts-grid">
+
+        <div class="script-card" data-cat="diagnostico" id="script-sysinfo">
+          <div class="script-header">
+            <span class="script-icon">🔍</span>
+            <div>
+              <h4>Diagnóstico Integral del Sistema</h4>
+              <span class="script-tag">Diagnóstico</span>
+            </div>
+          </div>
+          <p>Métricas precisas de CPU, memoria RAM, salud de unidades SSD/HDD, interfaces de red y estado de servicios críticos.</p>
+          <div class="script-meta">
+            <span>⏱ ~1 min</span>
+            <span>📄 Consola limpia</span>
+            <span>✅ Sin dependencias</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="sysinfo" id="copy-sysinfo">📋 Copiar comando</button>
+            <a href="scripts/Diagnostico-Sistema.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-sysinfo">
+            <code>irm https://agenticia.co/scripts/Diagnostico-Sistema.ps1 | iex</code>
+          </div>
+        </div>
+
+        <div class="script-card" data-cat="ad" id="script-adaudit">
+          <div class="script-header">
+            <span class="script-icon">🏢</span>
+            <div>
+              <h4>Auditoría de Active Directory</h4>
+              <span class="script-tag">Active Directory</span>
+            </div>
+          </div>
+          <p>Detecta cuentas inactivas &gt;90 días, contraseñas que nunca expiran, miembros del grupo Domain Admins y nivel funcional.</p>
+          <div class="script-meta">
+            <span>⏱ ~3 min</span>
+            <span>🔒 Reporte de riesgos</span>
+            <span>⚠ Requiere RSAT</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="adaudit" id="copy-adaudit">📋 Copiar comando</button>
+            <a href="scripts/AD-Auditoria.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-adaudit">
+            <code>irm https://agenticia.co/scripts/AD-Auditoria.ps1 | iex</code>
+          </div>
+        </div>
+
+        <div class="script-card" data-cat="seguridad" id="script-hardening">
+          <div class="script-header">
+            <span class="script-icon">🔐</span>
+            <div>
+              <h4>Hardening de Seguridad CIS (W10/W11)</h4>
+              <span class="script-tag">Seguridad</span>
+            </div>
+          </div>
+          <p>Verifica y remedia vulnerabilidades críticas: desactiva SMBv1 (WannaCry), audita perfiles de Firewall y acceso remoto RDP con NLA.</p>
+          <div class="script-meta">
+            <span>⏱ ~2 min</span>
+            <span>🛡 Baseline CIS</span>
+            <span>⚠ Requiere Admin</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="hardening" id="copy-hardening">📋 Copiar comando</button>
+            <a href="scripts/Hardening-CIS-W11.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-hardening">
+            <code>irm https://agenticia.co/scripts/Hardening-CIS-W11.ps1 | iex</code>
+          </div>
+        </div>
+
+        <div class="script-card" data-cat="ad" id="script-adclean">
+          <div class="script-header">
+            <span class="script-icon">🧹</span>
+            <div>
+              <h4>Limpieza de Cuentas Inactivas en AD</h4>
+              <span class="script-tag">Active Directory</span>
+            </div>
+          </div>
+          <p>Identifica computadores y usuarios que no han iniciado sesión en el dominio en más de 90 días con opción de deshabilitación segura.</p>
+          <div class="script-meta">
+            <span>⏱ ~3 min</span>
+            <span>🛡 Modo Auditoría/Fix</span>
+            <span>⚠ Requiere RSAT</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="adclean" id="copy-adclean">📋 Copiar comando</button>
+            <a href="scripts/AD-Limpieza-Inactivos.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-adclean">
+            <code>irm https://agenticia.co/scripts/AD-Limpieza-Inactivos.ps1 | iex</code>
+          </div>
+        </div>
+
+        <div class="script-card" data-cat="seguridad" id="script-bitlocker">
+          <div class="script-header">
+            <span class="script-icon">🔑</span>
+            <div>
+              <h4>Diagnóstico de BitLocker &amp; TPM</h4>
+              <span class="script-tag">Seguridad</span>
+            </div>
+          </div>
+          <p>Comprueba el estado de cifrado de todas las particiones, presencia del chip TPM y tipo de protectores de clave activos.</p>
+          <div class="script-meta">
+            <span>⏱ ~1 min</span>
+            <span>🔑 Chequeo de Cifrado</span>
+            <span>⚠ Requiere Admin</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="bitlocker" id="copy-bitlocker">📋 Copiar comando</button>
+            <a href="scripts/BitLocker-Gestion.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-bitlocker">
+            <code>irm https://agenticia.co/scripts/BitLocker-Gestion.ps1 | iex</code>
+          </div>
+        </div>
+
+        <div class="script-card" data-cat="diagnostico" id="script-winget-script">
+          <div class="script-header">
+            <span class="script-icon">📦</span>
+            <div>
+              <h4>Instalador Silencioso Winget</h4>
+              <span class="script-tag">Despliegue</span>
+            </div>
+          </div>
+          <p>Script automatizado para aprovisionar estaciones de trabajo recién formateadas con un pack esencial corporativo de 1 línea.</p>
+          <div class="script-meta">
+            <span>⏱ ~4 min</span>
+            <span>📦 Desatendido</span>
+            <span>✅ Oficial Microsoft</span>
+          </div>
+          <div class="script-actions">
+            <button class="btn-script copy-btn" data-script="winget" id="copy-winget">📋 Copiar comando</button>
+            <a href="scripts/Instalador-Apps.ps1" download class="btn-script-dl">⬇ Descargar .ps1</a>
+          </div>
+          <div class="script-code hidden" id="code-winget">
+            <code>irm https://agenticia.co/scripts/Instalador-Apps.ps1 | iex</code>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ LABORATORIO OPEN SOURCE (GIT-TO-SERVICE) ══════════════════════ -->
+  <section class="section section-dark" id="laboratorio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Open Source Lab · Git-to-Service</span>
+        <h2 class="section-title">Repositorios Curados, Probados &amp; Listos</h2>
+        <p class="section-sub">Probamos y documentamos las mejores soluciones de GitHub para empresas. Con manual en español y créditos a sus autores. Si no tienes tiempo o personal técnico para desplegarlas, nosotros lo hacemos por ti.</p>
+      </div>
+
+      <div class="auto-grid">
+
+        <!-- Proyecto 1: PassCore -->
+        <div class="auto-card">
+          <div class="auto-header">
+            <span class="auto-icon">🔑</span>
+            <div class="auto-meta">
+              <h4>PassCore (Self-Service AD Password)</h4>
+              <div class="repo-creator-badge">
+                <span>Autor:</span> <a href="https://github.com/unosquare/passcore" target="_blank" rel="noopener">@unosquare/passcore</a>
+              </div>
+            </div>
+          </div>
+          <p>Portal web para que los empleados cambien su contraseña de Active Directory o desbloqueen su cuenta sin saturar a la mesa de ayuda.</p>
+          <ul class="repo-features">
+            <li><span>✓</span> Conexión segura LDAP / LDAPS con SSL</li>
+            <li><span>✓</span> Integración nativa con IIS en Windows Server</li>
+            <li><span>✓</span> Probado y traducido por el laboratorio AgenticIA</li>
+          </ul>
+          <div class="auto-footer">
+            <span class="auto-time">🛠 Despliegue: Llave en mano</span>
+            <a href="#contacto" class="auto-cta">Solicitar Despliegue</a>
+          </div>
+        </div>
+
+        <!-- Proyecto 2: Evolution API + n8n -->
+        <div class="auto-card featured-auto">
+          <div class="auto-badge">⭐ Top Demanda</div>
+          <div class="auto-header">
+            <span class="auto-icon">💬</span>
+            <div class="auto-meta">
+              <h4>WhatsApp AI Agents (Evolution + n8n)</h4>
+              <div class="repo-creator-badge">
+                <span>Stack:</span> <a href="https://github.com/EvolutionAPI/evolution-api" target="_blank" rel="noopener">Evolution API</a> + <a href="https://n8n.io" target="_blank" rel="noopener">n8n</a>
+              </div>
+            </div>
+          </div>
+          <p>Agente autónomo de WhatsApp conectado a modelos de IA para atender clientes, agendar citas y sincronizar datos en Google Sheets o CRM.</p>
+          <ul class="repo-features">
+            <li><span>✓</span> Cero costo por mensaje enviado (Infraestructura propia en VPS)</li>
+            <li><span>✓</span> Memoria conversacional y escalamiento a operador humano</li>
+            <li><span>✓</span> Configuración segura en Docker con SSL</li>
+          </ul>
+          <div class="auto-footer">
+            <span class="auto-time">🛠 Despliegue: 24 - 48h</span>
+            <a href="#contacto" class="auto-cta">Implementar en mi Negocio</a>
+          </div>
+        </div>
+
+        <!-- Proyecto 3: Docling / PDF Intelligence -->
+        <div class="auto-card">
+          <div class="auto-header">
+            <span class="auto-icon">📑</span>
+            <div class="auto-meta">
+              <h4>Docling &amp; PDF AI Extractor</h4>
+              <div class="repo-creator-badge">
+                <span>Autor:</span> <a href="https://github.com/DS4SD/docling" target="_blank" rel="noopener">@DS4SD/docling</a> (IBM Research)
+              </div>
+            </div>
+          </div>
+          <p>Extracción de tablas complejas, facturas y órdenes de compra en formato PDF hacia hojas de cálculo Excel o bases de datos sin errores de digitación.</p>
+          <ul class="repo-features">
+            <li><span>✓</span> Reconocimiento preciso de tablas estructuradas</li>
+            <li><span>✓</span> Pipeline automatizado en Python ejecutado en local o servidor</li>
+            <li><span>✓</span> Ahorro del 90% en digitación contable</li>
+          </ul>
+          <div class="auto-footer">
+            <span class="auto-time">🛠 Despliegue: Llave en mano</span>
+            <a href="#contacto" class="auto-cta">Solicitar Automatización</a>
+          </div>
+        </div>
+
+        <!-- Proyecto 4: PingCastle & AD Audit -->
+        <div class="auto-card">
+          <div class="auto-header">
+            <span class="auto-icon">🛡️</span>
+            <div class="auto-meta">
+              <h4>PingCastle / ADAudit Toolkit</h4>
+              <div class="repo-creator-badge">
+                <span>Comunidad:</span> <a href="https://www.pingcastle.com" target="_blank" rel="noopener">PingCastle Open Source</a>
+              </div>
+            </div>
+          </div>
+          <p>Evaluación de madurez y mapa de riesgos de Active Directory. Identifica rutas de ataque (bloodhound paths) y debilidades de GPO.</p>
+          <ul class="repo-features">
+            <li><span>✓</span> Genera informe ejecutivo con puntaje de riesgo de 0 a 100</li>
+            <li><span>✓</span> Mapa claro de brechas y pasos de remediación</li>
+            <li><span>✓</span> Acompañamiento experto en cierre de vulnerabilidades</li>
+          </ul>
+          <div class="auto-footer">
+            <span class="auto-time">🛠 Auditoría &amp; Consultoría</span>
+            <a href="#contacto" class="auto-cta">Solicitar Auditoría</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ AGENTES & IA PARA NEGOCIOS ══════════════════════ -->
+  <section class="section" id="ia">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Agencia de Automatización</span>
+        <h2 class="section-title">Agentes de IA Adaptados a tu Flujo de Trabajo</h2>
+        <p class="section-sub">No te vendemos licencias inútiles. Diagnosticamos qué cuellos de botella tiene tu empresa y desplegamos la solución exacta.</p>
+      </div>
+
+      <div class="ia-process">
+        <div class="ia-step" id="ia-step-1">
+          <div class="ia-step-num">01</div>
+          <div class="ia-step-content">
+            <h4>Mapeo de Procesos</h4>
+            <p>Identificamos las tareas manuales repetitivas que consumen tiempo a tu equipo y calculamos el retorno de inversión (ROI).</p>
+          </div>
+        </div>
+        <div class="ia-connector"></div>
+        <div class="ia-step" id="ia-step-2">
+          <div class="ia-step-num">02</div>
+          <div class="ia-step-content">
+            <h4>Diseño de la Arquitectura</h4>
+            <p>Seleccionamos la mejor tecnología open-source o cloud (n8n, Python, Docker, APIs de LLMs) priorizando bajo costo de operación.</p>
+          </div>
+        </div>
+        <div class="ia-connector"></div>
+        <div class="ia-step" id="ia-step-3">
+          <div class="ia-step-num">03</div>
+          <div class="ia-step-content">
+            <h4>Despliegue &amp; Pruebas</h4>
+            <p>Configuramos el entorno, realizamos pruebas de estrés y conectamos tus bases de datos o canales de mensajería.</p>
+          </div>
+        </div>
+        <div class="ia-connector"></div>
+        <div class="ia-step" id="ia-step-4">
+          <div class="ia-step-num">04</div>
+          <div class="ia-step-content">
+            <h4>Soporte &amp; Monitoreo</h4>
+            <p>Capacitamos a tu personal y brindamos acompañamiento continuo con métricas claras de efectividad y uptime.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="ia-cases">
+        <h3>Casos de uso empresariales</h3>
+        <div class="cases-grid">
+          <div class="case-chip">💬 Asistentes de WhatsApp con IA y cotizador en tiempo real</div>
+          <div class="case-chip">🧾 Extracción automática de datos de facturas PDF a Excel</div>
+          <div class="case-chip">🏢 Autoservicio de cambio de contraseña en Active Directory</div>
+          <div class="case-chip">📅 Agendamiento autónomo de citas médicas o comerciales</div>
+          <div class="case-chip">🚨 Alertas tempranas de ciberseguridad y servidores caídos</div>
+          <div class="case-chip">📊 Reportes automáticos semanales para gerencia general</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTACTO & HABEAS DATA ══════════════════════ -->
+  <section class="section section-dark" id="contacto">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contacto Directo</span>
+        <h2 class="section-title">Hablemos de tu Proyecto</h2>
+        <p class="section-sub">Describe tu requerimiento. Te responderemos en menos de 2 horas hábiles con una propuesta clara.</p>
+      </div>
+
+      <div class="contact-wrapper">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre o Contacto *</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Ej: Ricardo Ospina" required />
+            </div>
+            <div class="form-group">
+              <label for="empresa">Empresa / Negocio</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa o independiente" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Correo Electrónico *</label>
+              <input type="email" id="email" name="email" placeholder="correo@empresa.com" required />
+            </div>
+            <div class="form-group">
+              <label for="whatsapp">Número de WhatsApp *</label>
+              <input type="tel" id="whatsapp" name="whatsapp" placeholder="Ej: 316 055 5729" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="servicio">Servicio o Requerimiento de Interés *</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Selecciona una opción...</option>
+              <option value="Soporte Técnico y Mantenimiento">Soporte Técnico Especializado / Mantenimiento</option>
+              <option value="Active Directory y Dominio">Active Directory / Servidores / Dominio</option>
+              <option value="Auditoría de Seguridad y Hardening CIS">Auditoría de Seguridad &amp; Hardening CIS</option>
+              <option value="Despliegue Masivo y WinPE">Despliegue Masivo &amp; Entornos WinPE</option>
+              <option value="Despliegue de Repo Open Source (PassCore, Evolution, etc.)">Despliegue de Repositorio Open-Source (PassCore, Evolution, etc.)</option>
+              <option value="Agente de IA para WhatsApp o Negocios">Agente de IA para WhatsApp o Procesos de Negocio</option>
+              <option value="Otro Requerimiento Técnico">Otro Requerimiento Técnico</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Describe la situación o requerimiento *</label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describe brevemente qué necesitas resolver o implementar..." required></textarea>
+          </div>
+
+          <!-- Habeas Data Checkbox -->
+          <div class="form-check">
+            <input type="checkbox" id="habeas" name="habeas" required />
+            <label for="habeas">
+              Autorizo el tratamiento de mis datos según la <a href="javascript:void(0)" onclick="abrirModalHabeas()" style="color:var(--violet-l); text-decoration:underline;">Política de Tratamiento de Datos (Ley 1581 de 2012)</a> de AgenticIA.
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span id="btnText">🚀 Enviar Solicitud de Servicio</span>
+              <span id="btnLoader" class="hidden">Enviando solicitud...</span>
+            </button>
+            <a href="https://wa.me/573160555729?text=Hola%20AgenticIA%2C%20deseo%20solicitar%20asesor%C3%ADa%20o%20soporte%20t%C3%A9cnico." 
+               target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Chat Directo por WhatsApp
+            </a>
+          </div>
+          <div id="formMsg" class="form-msg hidden"></div>
+        </form>
+
+        <div class="contact-info">
+          <div class="info-card">
+            <span class="info-icon">⚡</span>
+            <div>
+              <h4>Respuesta en menos de 2 horas</h4>
+              <p>Atención prioritaria y ágil para empresas en días hábiles. Emergencias atendidas vía WhatsApp.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🛡️</span>
+            <div>
+              <h4>Política de Cero Datos Sensibles</h4>
+              <p>Nunca solicitamos contraseñas de correos ni claves bancarias. Todas las conexiones remotas son asistidas y supervisadas.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🌐</span>
+            <div>
+              <h4>Cobertura Nacional Remota</h4>
+              <p>Atendemos incidentes de servidores y estaciones de trabajo en toda Colombia y Latinoamérica de forma segura.</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <span class="info-icon">🤖</span>
+            <div>
+              <h4>Garantía de Implementación</h4>
+              <p>Cada flujo o script desplegado cuenta con acompañamiento y ajustes en producción incluidos.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ MODAL DE HABEAS DATA / LEY 1581 COLOMBIA ══════════════════════ -->
+  <div class="modal-backdrop" id="modalHabeas">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h3>📜 Política de Tratamiento de Datos (Ley 1581 de 2012)</h3>
+        <button type="button" class="modal-close" onclick="cerrarModalHabeas()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>En cumplimiento de la <strong>Ley Estatutaria 1581 de 2012</strong> y el Decreto Reglamentario 1377 de 2013 de la República de Colombia, <strong>AgenticIA</strong> informa a sus clientes y usuarios:</p>
+        
+        <h4>1. Responsable del Tratamiento</h4>
+        <p>AgenticIA, servicios de infraestructura de TI, Active Directory y automatización de procesos empresariales con IA. Canal oficial de atención: WhatsApp +57 316 055 5729.</p>
+
+        <h4>2. Finalidad Exclusiva</h4>
+        <p>Los datos suministrados voluntariamente (Nombre, Empresa, Correo, WhatsApp y descripción del requerimiento) se utilizan con el único propósito de responder a la solicitud comercial o técnica, coordinar sesiones de diagnóstico y realizar el seguimiento de los servicios contratados.</p>
+
+        <h4>3. Política Estricta de Cero Datos Sensibles</h4>
+        <p>AgenticIA <strong>NO solicita, NO recopila ni almacena</strong> datos sensibles tales como contraseñas bancarias, claves de correos personales, números de tarjetas de crédito o información personal confidencial. Durante las sesiones remotas de soporte asistido, el usuario mantiene en todo momento el control visual de la pantalla.</p>
+
+        <h4>4. Derechos del Titular (Habeas Data)</h4>
+        <p>El titular tiene derecho a conocer, actualizar, rectificar o solicitar la eliminación total de sus datos de contacto en cualquier momento escribiendo a nuestra línea oficial de atención.</p>
+
+        <h4>5. Confidencialidad y No Cesión</h4>
+        <p>Tus datos jamás serán vendidos, compartidos ni cedidos a terceras empresas con fines publicitarios.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" onclick="cerrarModalHabeas()">Entendido y Acepto</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-text">Agentic<span class="brand-accent">IA</span></span>
+          <p>Infraestructura TI, Active Directory, Seguridad CIS y Agentes de IA para empresas en Colombia y Latinoamérica.</p>
+        </div>
+        <div class="footer-links">
+          <div class="footer-col">
+            <h5>Servicios TI</h5>
+            <a href="#srv-soporte">Soporte Especializado</a>
+            <a href="#srv-ad">Active Directory</a>
+            <a href="#srv-auditoria">Auditoría &amp; Hardening</a>
+            <a href="#srv-despliegue">Despliegue Masivo</a>
+          </div>
+          <div class="footer-col">
+            <h5>Recursos Libres</h5>
+            <a href="#winget">Winget Express Web</a>
+            <a href="#scripts">Scripts PowerShell</a>
+            <a href="#laboratorio">Laboratorio Open Source</a>
+            <a href="#ia">Agentes &amp; Procesos IA</a>
+          </div>
+          <div class="footer-col">
+            <h5>Proyectos Open Source</h5>
+            <a href="https://github.com/unosquare/passcore" target="_blank" rel="noopener">PassCore (Unosquare)</a>
+            <a href="https://github.com/EvolutionAPI/evolution-api" target="_blank" rel="noopener">Evolution API</a>
+            <a href="https://github.com/DS4SD/docling" target="_blank" rel="noopener">Docling (IBM Research)</a>
+            <a href="https://n8n.io" target="_blank" rel="noopener">n8n Automation</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="yearSpan">2026</span> AgenticIA. Todos los derechos reservados.</p>
+        <p><a href="javascript:void(0)" onclick="abrirModalHabeas()">Política de Habeas Data (Ley 1581 de 2012)</a> · Cero Datos Sensibles</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
